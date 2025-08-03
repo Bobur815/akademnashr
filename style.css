@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.header-div {
+    display: flex;
+    flex-direction: row;
+    position: sticky;
+    background-color: white;
+    justify-content: space-between;
+    margin-left: 500px;
+    margin-right: 500px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.sections nav {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 20px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    font-weight: 450px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    color: black;
+}
+
+nav a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 10%;
+    background-color: coral;
+    left: 0;
+    top: 100%;
+    z-index: -1;
+    transition: top 0.2s ease-in;
+}
+
+nav a:hover::before {
+    top: 0;
+}
+
+nav a:hover {
+    color: coral;
+}
+
+.register {
+    background-color: coral;
+    color: white;
+    border: none;
+    font-size: 20px;
+    padding: 10px;
+    margin-left: 50px;
+    border-radius: 8px;
+}
+
+.register:hover {
+    background-color: rgb(245, 115, 68);
+    cursor: pointer;
+}
+
+.python-div {
+    background-color: rgb(37, 37, 37);
+    width: 100%;
+    height: 500px;
+}
+
+.python {
+    margin-left: 500px;
+    margin-right: 500px;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.python-img-div img {
+    margin-top: 40px;
+    border-radius: 8px;
+    box-shadow: 30px 30px 0px 0px rgba(242, 88, 22, 0.496);
+}
+
+.python-text-div {
+    display: flex;
+    flex-direction: column;
+    width: 380px;
+    gap: 34px;
+    margin-top: 60px;
+}
+
+.python-text-div h2 {
+    font-size: 34px;
+}
+
+.python-text-div input {
+    outline: none;
+    border: none;
+    border-top: 3px solid coral;
+    width: 80px;
+    background: none;
+}
+
+.python-text-div h2,
+p,
+button {
+    color: white;
+}
+
+.orderBtn {
+    background-color: rgb(237, 103, 54);
+    font-size: 14px;
+    padding: 10px;
+    width: 160px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.nega {
+    display: inline-block;
+    flex-direction: column;
+    padding-left: 500px;
+    padding-top: 170px;
+}
+
+.nega input {
+    outline: none;
+    border: none;
+    border-top: 3px solid coral;
+    width: 80px;
+    background: none;
+}
+
+.nega h1 {
+    font-size: 70px;
+}
+
+.why {
+    width: 400px;
+}
+
+.oson {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.engsara {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tezkor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.reasons {
+    margin-top: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: 500px;
+    gap: 20px;
+}
+
+.reasons img {
+    width: 85px;
+    height: 85px;
+    background-color: rgb(255, 224, 213);
+    border-radius: 50%;
+    padding: 25px;
+}
+
+.reasons .p1 {
+    font-size: 24px;
+    color: black;
+    font-weight: bold;
+}
+
+.reasons .p2 {
+    font-size: 20px;
+    color: black;
+}
+
+.bolalar {
+    background-color: rgb(37, 37, 37);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    max-width: 1130px;
+    margin: 300px auto;
+    margin-bottom: 180px;
+    position: relative;
+}
+
+.bolalar img {
+    border-radius: 12px;
+    position: absolute;
+    margin-left: 620px;
+    margin-bottom: 100px;
+}
+
+.aksiya {
+    padding: 100px 10px 60px 50px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.aksiya h2 {
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.aksiya p {
+    color: #ddd;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.rasm-quti {
+    position: absolute;
+    border-radius: 12px;
+    margin-bottom: 650px;
+}
+
+.rasm-quti img {
+    border-radius: 10px;
+    display: block;
+}
+
+.footer-div {
+    background-color: rgb(243, 245, 247);
+    width: 100%;
+    height: 450px;
+    border: 2px solid black;
+    border: none;
+}
+
+.footer-info-div {
+    padding-top: 20px;
+    margin-left: 500px;
+    margin-right: 500px;
+    height: 100%;
+
+}
+
+.about {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.icons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.icons img{
+    width: 30px;
+    height: 30px;
+
+}
+
+.icons img:hover{
+    background-color: coral;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.footer-info-div input{
+    outline: none;
+    background: none;
+    border: none;
+    border-bottom: 3px solid rgb(114, 112, 112);
+    width: 100%;
+    margin-top: 30px;
+}
+
+.informations{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: 120px;
+    margin-top: 25px;
+}
+.informations div{
+    display: flex;
+    flex-direction: column;
+    line-height: 35px;
+}
+
+.informations div a{
+    color: rgb(65, 64, 64);
+}
+
+.informations div a:hover{
+    color: coral;
+}
